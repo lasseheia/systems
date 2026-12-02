@@ -12,7 +12,7 @@ resource "incus_storage_volume" "zigbee2mqtt_data" {
 resource "incus_image" "zigbee2mqtt" {
   source_image = {
     remote = "github"
-    name   = "koenkk/zigbee2mqtt:2.14.3@sha256:fb4a6b0f6868ad1cd6a9996479802b2420e599c3463b62bbff8c8cd9a908f43a"
+    name   = "koenkk/zigbee2mqtt:2.14.4@sha256:c8148d9f81561af71078b4d74515911748366c32ca6e8a722923b6d2e53ec76a"
   }
 }
 
